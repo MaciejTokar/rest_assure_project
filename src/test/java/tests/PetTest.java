@@ -207,9 +207,5 @@ public class PetTest {
         petClient.putPet(pet)
                 .then()
                 .statusCode(200);
-//        TODO
-//        dodać te same mechanizmy do user i store z petstore v2
-//        komunikacja asynchroniczna - ogarnąć, w AWS z SQS - na czym polega, jakie są kody odpowiedzi (stosowanie, w jakiej sytuacji), w jaki sposób requesty są przekazywane
-//        poczytać o kafka
     }
 }

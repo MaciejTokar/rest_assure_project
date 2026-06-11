@@ -14,6 +14,7 @@ import java.util.List;
 @NoArgsConstructor
 @AllArgsConstructor
 public class Pet {
+
     private Long id;
     private Category category;
     private String name;

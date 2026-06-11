@@ -8,6 +8,7 @@ import lombok.AllArgsConstructor;
 @NoArgsConstructor
 @AllArgsConstructor
 public class ResponseCode {
+
     private int code;
     private String type;
     private String message;

@@ -4,6 +4,7 @@ import lombok.Getter;
 import com.fasterxml.jackson.annotation.JsonValue;
 
 public enum Status {
+
     AVAILABLE("available"),
     SOLD("sold"),
     PENDING("pending"),

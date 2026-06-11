@@ -1,12 +1,12 @@
 package builder;
 
-import pojo.Category;
 import pojo.Pet;
 import pojo.Tags;
+import pojo.Category;
 import pojo.enums.Status;
 
-import java.util.Arrays;
 import java.util.List;
+import java.util.Arrays;
 
 public class PetFactory {
 

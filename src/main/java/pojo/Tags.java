@@ -1,7 +1,7 @@
 package pojo;
 
-import lombok.Builder;
 import lombok.Data;
+import lombok.Builder;
 import lombok.NoArgsConstructor;
 import lombok.AllArgsConstructor;
 
@@ -10,6 +10,7 @@ import lombok.AllArgsConstructor;
 @AllArgsConstructor
 @Builder(toBuilder = true)
 public class Tags {
+
     private Long id;
     private String name;
 }
